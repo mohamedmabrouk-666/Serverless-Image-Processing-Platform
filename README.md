@@ -58,7 +58,6 @@ processed/
 The processor only handles objects under `original/`, preventing a recursive trigger when Lambda writes to `processed/`.
 
 ---
-# steps to create this project on AWS
 ## Lambda functions
 
 ### 1. API Lambda
@@ -95,7 +94,7 @@ and it has these permissions to be able access S3:
 - `s3:PutObject`
 - `dynamodb:UpdateItem`
 
-## Deployment outline for this project
+# Deployment outline for this project
 
 ### 1. Create S3 bucket
 
