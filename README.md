@@ -13,10 +13,10 @@ The project follows a this architecture:
 and this architecture also:
 
 ```text
-User
-  |
-  v
-Client
+   User
+    |
+    v
+   Client
 (Postman / curl)
        │
        ▼
@@ -58,6 +58,7 @@ processed/
 The processor only handles objects under `original/`, preventing a recursive trigger when Lambda writes to `processed/`.
 
 ---
+# steps to create this project on AWS
 ## Lambda functions
 
 ### 1. API Lambda
