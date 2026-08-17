@@ -217,7 +217,7 @@ from project4-image-processor page
 
 
 
-### 6.Configure S3 Event Notification
+### 6. Configure S3 Event Notification
 
 Configure the bucket to trigger Processor Lambda for:
 
@@ -229,7 +229,7 @@ Destination: project4-image-processor
 ```
 
 
-### 6. Create API Gateway
+### 7. Create API Gateway
 
 Create HTTP routes:
 
